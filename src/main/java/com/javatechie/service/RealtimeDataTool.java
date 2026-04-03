@@ -26,10 +26,4 @@ public class RealtimeDataTool {
                 .getForObject("https://api.weatherapi.com/v1/timezone.json?q=" + city + "&key=cbadb6cabe224ddd864182546261803", String.class);
     }
 
-
-    public void add(int a, int b) {
-
-    }
-
-
 }
